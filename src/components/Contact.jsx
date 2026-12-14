@@ -21,13 +21,21 @@ function Contact() {
           Entre em contato conosco.
         </p>
 
-        <div className="contact-links">
+         <div className="contact-links">
 
-          <a href="#">
+          <a
+            href="https://wa.me/5511952171588"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             WhatsApp
           </a>
 
-          <a href="#">
+          <a
+            href="https://www.instagram.com/larissabarbosastudio/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Instagram
           </a>
 
